@@ -1,0 +1,4 @@
+interface:
+  display_name: "国风水墨水彩猫狗肖像"
+  short_description: "一键将猫狗照片绘成保留神态与花纹的国风水墨水彩肖像。"
+  default_prompt: "使用 $guofeng-pet-portrait 按 skill 风格生成这张猫狗照片。"
